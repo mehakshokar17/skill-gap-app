@@ -221,10 +221,5 @@ with st.expander("For teachers: see a whole class's gaps from an Excel file"):
         except Exception:
             st.error("I couldn't read that file. Save it as .xlsx or .csv and try again.")
 
-with st.expander("Change the roles, skills or topics"):
-    st.write("Everything comes from skills_map.xlsx. Edit it in Excel and upload it to the app's repo. No code change needed.")
-    st.download_button("Download skills_map.xlsx", (HERE / "skills_map.xlsx").read_bytes(), file_name="skills_map.xlsx",
-                       mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
-
 st.caption("Plan writer: " + ("Claude" if API_KEY else "offline (no API key set)")
            + ". Targets are a starting point from common entry-level job posts, not market research.")
